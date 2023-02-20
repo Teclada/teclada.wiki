@@ -30,7 +30,7 @@ The Teclada host runtime works like an advanced `sshd`, but is much easier to se
 ## Manual installation
 This installation works on any x64 Linux machine with glibc. However, it can be complicated to install the dependencies, so we recommend using one of the package-manager methods above if possible.
 
- 1. Install dependencies
+ 1. Install dependencies.
     Teclada has very few dependencies, but it does have some. There's a good chance you have all of these installed already. However, if Teclada doesn't boot properly, you might want to make sure you have these installed: `libc++`, `libunwind`, `libc++abi`. You also need these packages, which are usually part of your linux distro: `linux-vdso`, `libm`, `libc`, `ld-linux-x86-64`, and `libgcc_s`.
 
  2. Download and install the package:
