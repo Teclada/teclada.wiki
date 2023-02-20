@@ -30,10 +30,7 @@ The Teclada host runtime works like an advanced `sshd`, but is much easier to se
 ## Manual installation
 This installation works on any x64 Linux machine with glibc. However, it can be complicated to install the dependencies, so we recommend using one of the package-manager methods above if possible.
 
- 1. Install dependencies.
-    Teclada has very few dependencies, but it does have some. There's a good chance you have all of these installed already. However, if Teclada doesn't boot properly, you might want to make sure you have these installed: `libc++`, `libunwind`, `libc++abi`. You also need these packages, which are usually part of your linux distro: `linux-vdso`, `libm`, `libc`, `ld-linux-x86-64`, and `libgcc_s`.
-
- 2. Download and install the package:
+ 1. Download and install the package:
 
     ```
     wget https://app.teclada.com/teclada.tar.gz
@@ -44,7 +41,7 @@ This installation works on any x64 Linux machine with glibc. However, it can be 
     sudo tar -xf teclada.tar.gz -C "$install_location"
     ```
 
- 3. Connect to your Teclada account:
+ 2. Connect to your Teclada account:
     ```
     sudo "$install_location/bin/teclada_setup" setup
     ```
@@ -87,3 +84,7 @@ brew install bash
     ```
     sudo "$install_location/usr/local/bin/teclada_setup" setup
     ```
+
+# Installing without Root
+
+We recommend installing Teclada as root. But, installing it without root is possible. See [These Instructions](/Teclada/teclada/wiki/Installing-without-root).
