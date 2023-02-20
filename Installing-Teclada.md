@@ -28,7 +28,7 @@ The Teclada host runtime works like an advanced `sshd`, but is much easier to se
     ```
 
 ## Manual installation
-This installation works on any x64 Linux machine with glibc. However, it can be complicated to install the dependencies, so we recommend using one of the package-manager methods above if possible.
+This installation works on any x64 Linux machine with glibc. However, it's a bit more complicated, so we recommend using one of the package-manager methods above if possible.
 
  1. Download and install the package:
 
