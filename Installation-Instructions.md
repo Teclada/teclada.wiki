@@ -1,5 +1,3 @@
-# Installation Instructions
-
 The Teclada host runtime works like an advanced `sshd`, but is much easier to set up. pick the package manager for your distro:
 
 # Linux
