@@ -49,7 +49,7 @@ This installation works on any x64 Linux machine with glibc. However, it's a bit
 # Mac
 We currently support M1 Macs (and presumably M2 as well).
 
-### Installing Prerequisites
+## Installing Prerequisites
 
 Teclada needs a modern version of Bash - install it with Homebrew. It won't overwrite the Mac's built-in Bash binary.
 
