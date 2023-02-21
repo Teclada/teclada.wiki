@@ -20,6 +20,18 @@ git log --author="David" --since="3 days ago"
 ```
 Which absolutely works :)
 
+# Background tasks
+
+In a normal terminal, running a background command with `&` has some serious limitations. Any output gets mixed in with subsequent commands, and you generally can't run interactive commands in the background at all. In Teclada, that's not the case.
+
+ - Run a command with &? Great. Its output stays in its own box.
+ - Run a command like `vim &`? Also great. You can keep that editor open and interact with it, while still running commands below.
+ - Want to foreground a command? No need! All commands are actually in the foreground - just scroll up.
+
 # Improved Autocomplete
 
 You'll probably see this one as you type. Autocomplete is now automatic, and is both displayed and selectable in a vscode-style popup. When it appears, you can use up/down to scroll through the options, <TAB> to pick one, or escape to close the box.
+
+# Connection Setup
+
+With standard `sshd`, setting up a connection can be painful. You might need to configure annoying network settings like NAT punching, firewalls, port forwarding, etc. just to connect to a machine. With Teclada, there's none of that. Your machine connects *outward* to Teclada's servers, just like any modern remote access product.
