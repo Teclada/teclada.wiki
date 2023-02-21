@@ -49,3 +49,7 @@ Some examples:
  - - runner with machine user 1000
 
  In industry, this is often called by the extremely confusing name "discretionary access control". (If a user cannot delegate their privilege to other users, this is called "mandatory access control").
+
+The "manager" and "owner" privileges inherently allow granting more privileges, so this check box does not appear when granting those privileges.
+
+One warning: when this check box is checked, users may be able to grant access to others without being able to revoke that access.
