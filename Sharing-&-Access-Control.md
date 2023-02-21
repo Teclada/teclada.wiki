@@ -53,3 +53,7 @@ Some examples:
 The "manager" and "owner" privileges inherently allow granting more privileges, so this check box does not appear when granting those privileges.
 
 One warning: when this check box is checked, users may be able to grant access to others without being able to revoke that access.
+
+# Session Access Tiers
+
+We'd like to implement the ability to grant access for a specific session only, but unfortunately we don't have that feature yet.
