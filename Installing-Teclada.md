@@ -2,6 +2,8 @@ The Teclada host runtime works like an advanced `sshd`, but is much easier to se
 
 # Linux
 
+We support Ubuntu 18.04+, Debian 8+, and Fedora 36+. If you need packages for another distro, please contact us and let us know - so we can prioritize it.
+
 ## `apt` (Debian, Ubuntu)
 
  1. Add the Teclada apt repo and install the `teclada` package.
@@ -15,7 +17,7 @@ The Teclada host runtime works like an advanced `sshd`, but is much easier to se
     sudo teclada_setup setup
     ```
 
-## `yum` / `dnf` (Fedora, CentOS, RHEL)
+## `yum` / `dnf` (Fedora)
  1. Add the rpm repo and install the `teclada` package. Substitute `yum` for `dnf` if you prefer.
     ```
     curl -s https://app.teclada.com/rpm_setup.sh | sudo bash
@@ -28,7 +30,7 @@ The Teclada host runtime works like an advanced `sshd`, but is much easier to se
     ```
 
 ## Manual installation
-This installation works on any x64 Linux machine with glibc. However, it's a bit more complicated, so we recommend using one of the package-manager methods above if possible.
+This installation method is not recommended. We have only prepared one manual installation package, based on the same files as the Ubuntu 22.04 release package. It should work with Ubuntu 22.04+ and Fedora 36+. If you need a manual installation package for another system, please contact us with your use-case.
 
  1. Download and install the package:
 
@@ -47,7 +49,7 @@ This installation works on any x64 Linux machine with glibc. However, it's a bit
     ```
 
 # Mac
-We currently support M1 Macs (and presumably M2 as well).
+We currently support Apple Silicon Macs.
 
 ## Installing Prerequisites
 
