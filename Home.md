@@ -6,4 +6,4 @@ Access your computers from anywhere, collaborate seamlessly with multiple users 
 
 # Documentation
 
-See the sidebar on the right.
+See the sidebar on the right. Start with [Installing Teclada](/Teclada/teclada/wiki/Installing-Teclada).
