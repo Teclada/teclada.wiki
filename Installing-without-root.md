@@ -1,5 +1,7 @@
 The host daemon can be manually installed as a non-root user. However, we strongly recommend that Teclada be installed as root, like sshd. The user installation support is mainly intended for nonstandard installations like running in a container, or debugging.
 
+This requires our 'manual installation' package. We have only prepared one manual installation package, based on the same files as the Ubuntu 22.04 release package. It should work with Ubuntu 22.04+ and Fedora 36+. If you need a manual installation package for another system, please contact us with your use-case.
+
 When installed as root, Teclada can be used to access any user (with access control rules you specify) and automatically starts at boot.
 
 When installed as a non-root user, Teclada can only be used to access that user, and unfortunately does not (yet) start automatically on boot - you need to manually run the teclada daemon.
