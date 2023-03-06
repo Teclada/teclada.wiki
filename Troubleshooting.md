@@ -1,4 +1,4 @@
-Teclada is a new product. There's a good chance it has bugs. If you run into trouble, please email support@teclada.com and we'd be happy to help. In fact, please do email us! Your feedback helps us make the product better.
+Teclada is a new product. There's a good chance it has bugs. If you run into trouble, please email support@teclada.com or [contact us on Discord](https://discord.gg/Z4gkvBBc4Q) and we'd be happy to help. In fact, please do email us! Your feedback helps us make the product better.
 
 # Rebooting
 You can reboot Teclada with:
