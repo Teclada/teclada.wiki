@@ -65,7 +65,7 @@ brew install bash
 
 ## Installing Teclada
 
- 1. Download and install the package:
+ 1. Download and install the package. It's just unpacking a tarball :)
 
     ```
     curl -0 https://app.teclada.com/mac_package.tar.gz --output mac_package.tar.gz
