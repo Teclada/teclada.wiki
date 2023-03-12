@@ -25,7 +25,6 @@ nohup "$install_location/bin/teclada" &
 ```
 
 # Mac
-We currently support M1 Macs (and presumably M2 as well).
 
 ### Installing Prerequisites
 
@@ -41,15 +40,35 @@ brew install bash
 
 ## Installing Teclada
 
-```
-curl -0 https://app.teclada.com/mac_package.tar.gz --output mac_package.tar.gz
-install_location="$HOME/.teclada"  # Feel free to change.
-mkdir -p "$install_location"
-tar -xf mac_package.tar.gz -C "$install_location"
-"$install_location/usr/local/bin/teclada_setup" setup  --user
-```
+Download the package.
 
-Then, to run Teclada:
-```
-nohup "$install_location/usr/local/bin/teclada" &
-```
+
+ 1. Download the package.
+
+    For Apple Silicon:
+    ```
+    curl -0 https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_arm64.tar.gz --output teclada.tar.gz
+    ```
+
+    For Intel:
+    ```
+    curl -0 https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_x86_64.tar.gz --output teclada.tar.gz
+    ```
+
+2. Install Teclada (it's just unpacking a tarball):
+    
+    ```
+    export install_location="<wherever/you/would/like>"
+    sudo tar -xf teclada.tar.gz -C "$install_location"
+    ```
+
+3. Connect to your Teclada account:
+    ```
+    sudo teclada_setup setup
+    ```
+
+
+4. To run Teclada:
+    ```
+    nohup "$install_location/usr/local/bin/teclada" &
+    ```
