@@ -49,7 +49,7 @@ This installation method is not recommended. We have only prepared one manual in
     ```
 
 # Mac
-We currently support Apple Silicon Macs.
+We support both Intel and Apple Silicon Macs.
 
 ## Installing Prerequisites
 
@@ -65,26 +65,27 @@ brew install bash
 
 ## Installing Teclada
 
- 1. Download and install the package. It's just unpacking a tarball :)
+ 1. Download the package.
 
+    For Apple Silicon:
     ```
-    curl -0 https://app.teclada.com/mac_package.tar.gz --output mac_package.tar.gz
+    curl -0 https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_arm64.tar.gz --output teclada.tar.gz
+    ```
+
+    For Intel:
+    ```
+    curl -0 https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_x86_64.tar.gz --output teclada.tar.gz
+    ```
+
+2. Install Teclada (it's just unpacking a tarball):
     
-    # Will install to the default location. You can change it if needed.
-    install_location="/"
-    
-    sudo tar -xf mac_package.tar.gz -C "$install_location"
-    
+    ```
+    sudo tar -xf teclada.tar.gz -C "/"
     ```
 
  2. Connect to your Teclada account:
     ```
     sudo teclada_setup setup
-    ```
-    
-    If you changed the `$install_location`, you may need to use the full path:
-    ```
-    sudo "$install_location/usr/local/bin/teclada_setup" setup
     ```
 
 # Installing without Root
