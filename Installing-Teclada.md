@@ -44,17 +44,22 @@ This installation method is not recommended. We have only prepared one manual in
  1. Download and install the package:
 
     ```
-    wget https://app.teclada.com/teclada.tar.gz
+    wget https://github.com/Teclada/teclada/releases/latest/download/teclada_linux.tar.gz
     
     # Will install to the default location. You can change it if needed.
     install_location="/"
     
-    sudo tar -xf teclada.tar.gz -C "$install_location"
+    sudo tar -xf teclada_linux.tar.gz -C "$install_location"
     ```
 
  2. One time setup to link this computer to your Teclada account:
     ```
     sudo "$install_location/bin/teclada_setup" setup
+    ```
+
+ 3. Start Teclada:
+    ```
+    sudo nohup "$install_location/bin/teclada" &
     ```
 
 # Mac
