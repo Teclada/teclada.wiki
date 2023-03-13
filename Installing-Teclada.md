@@ -12,22 +12,27 @@ We support Ubuntu 20.04+, Debian 11+, and Fedora 36+. If you need packages for a
     sudo apt install teclada
     ```
 
- 2. Connect to your Teclada account:
+ 2. One time setup to link this computer to your Teclada account:
     ```
     sudo teclada_setup setup
     ```
 
+ 3. Begin accessing your computer from https://app.teclada.com/
+
 ## `yum` / `dnf` (Fedora)
+
  1. Add the rpm repo and install the `teclada` package. Substitute `yum` for `dnf` if you prefer.
     ```
     curl -s https://app.teclada.com/rpm_setup.sh | sudo bash
     sudo yum install teclada
     ```
 
- 2. Connect to your Teclada account:
+ 2. One time setup to link this computer to your Teclada account:
     ```
     sudo teclada_setup setup
     ```
+
+ 3. Begin accessing your computer from https://app.teclada.com/
 
 ## CentOS/Redhat
 
@@ -47,7 +52,7 @@ This installation method is not recommended. We have only prepared one manual in
     sudo tar -xf teclada.tar.gz -C "$install_location"
     ```
 
- 2. Connect to your Teclada account:
+ 2. One time setup to link this computer to your Teclada account:
     ```
     sudo "$install_location/bin/teclada_setup" setup
     ```
@@ -87,10 +92,12 @@ brew install bash
     sudo tar -xf teclada.tar.gz -C "/"
     ```
 
- 2. Connect to your Teclada account:
+ 2. One time setup to link this computer to your Teclada account:
     ```
     sudo teclada_setup setup
     ```
+
+ 3. Begin accessing your computer from https://app.teclada.com/
 
 # Installing without Root
 
