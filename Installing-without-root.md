@@ -12,10 +12,10 @@ If you still want to install as a non-root user, keep reading.
 
 
 ```
-wget https://app.teclada.com/teclada.tar.gz
+wget https://github.com/Teclada/teclada/releases/latest/download/teclada_linux.tar.gz
 install_location="$HOME/.teclada"  # Feel free to change.
 mkdir -p "$install_location"
-tar -xf teclada.tar.gz -C "$install_location"
+tar -xf teclada_linux.tar.gz -C "$install_location"
 "$install_location/bin/teclada_setup" setup  --user
 ```
 
