@@ -21,13 +21,17 @@ We support Ubuntu 20.04+, Debian 11+, and Fedora 36+. If you need packages for a
  1. Add the rpm repo and install the `teclada` package. Substitute `yum` for `dnf` if you prefer.
     ```
     curl -s https://app.teclada.com/rpm_setup.sh | sudo bash
-    yum install teclada
+    sudo yum install teclada
     ```
 
  2. Connect to your Teclada account:
     ```
     sudo teclada_setup setup
     ```
+
+## CentOS/Redhat
+
+Automated package installation coming soon. Contact support@teclada.com for manual RHEL/CentOS instructions. We're happy to help you get started.
 
 ## Manual installation
 This installation method is not recommended. We have only prepared one manual installation package, based on the same files as the Ubuntu 22.04 release package. It should work with Ubuntu 22.04+ and Fedora 36+. If you need a manual installation package for another system, please contact us with your use-case.
@@ -56,7 +60,7 @@ We support both Intel and Apple Silicon Macs.
 Teclada needs a modern version of Bash - install it with Homebrew. It won't overwrite the Mac's built-in Bash binary.
 
 ```
-# Install homebrew, if you haven't already:
+# Pre-req: Install homebrew, if you haven't already:
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
 # Install bash
@@ -67,12 +71,12 @@ brew install bash
 
  1. Download the package.
 
-    For Apple Silicon:
+    For Apple Silicon (M1, M2 macs):
     ```
     curl -0 https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_arm64.tar.gz --output teclada.tar.gz
     ```
 
-    For Intel:
+    For Intel (x86_64):
     ```
     curl -0 https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_x86_64.tar.gz --output teclada.tar.gz
     ```
