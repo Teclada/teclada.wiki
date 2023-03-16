@@ -44,12 +44,12 @@ This installation method is not recommended. We have only prepared one manual in
  1. Download and install the package:
 
     ```
-    wget https://github.com/Teclada/teclada/releases/latest/download/teclada_linux.tar.gz
+    curl -L https://github.com/Teclada/teclada/releases/latest/download/teclada_linux.tar.gz --output teclada.tar.gz
     
     # Will install to the default location. You can change it if needed.
     install_location="/"
     
-    sudo tar -xf teclada_linux.tar.gz -C "$install_location"
+    sudo tar -xf teclada.tar.gz -C "$install_location"
     ```
 
  2. One time setup to link this computer to your Teclada account:
@@ -83,12 +83,12 @@ brew install bash
 
     For Apple Silicon (M1, M2 macs):
     ```
-    curl -0 https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_arm64.tar.gz --output teclada.tar.gz
+    curl -L https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_arm64.tar.gz --output teclada.tar.gz
     ```
 
     For Intel (x86_64):
     ```
-    curl -0 https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_x86_64.tar.gz --output teclada.tar.gz
+    curl -L https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_x86_64.tar.gz --output teclada.tar.gz
     ```
 
 2. Install Teclada (it's just unpacking a tarball):
