@@ -12,10 +12,10 @@ If you still want to install as a non-root user, keep reading.
 
 
 ```
-wget https://github.com/Teclada/teclada/releases/latest/download/teclada_linux.tar.gz
+curl -L https://github.com/Teclada/teclada/releases/latest/download/teclada_linux.tar.gz --output teclada.tar.gz
 install_location="$HOME/.teclada"  # Feel free to change.
 mkdir -p "$install_location"
-tar -xf teclada_linux.tar.gz -C "$install_location"
+tar -xf teclada.tar.gz -C "$install_location"
 "$install_location/bin/teclada_setup" setup  --user
 ```
 
@@ -47,12 +47,12 @@ Download the package.
 
     For Apple Silicon:
     ```
-    curl -0 https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_arm64.tar.gz --output teclada.tar.gz
+    curl -L https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_arm64.tar.gz --output teclada.tar.gz
     ```
 
     For Intel:
     ```
-    curl -0 https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_x86_64.tar.gz --output teclada.tar.gz
+    curl -L https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_x86_64.tar.gz --output teclada.tar.gz
     ```
 
 2. Install Teclada (it's just unpacking a tarball):
