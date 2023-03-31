@@ -12,12 +12,12 @@ We support Ubuntu 20.04+, Debian 11+, and Fedora 36+. If you need packages for a
     sudo apt install teclada
     ```
 
- 2. One time setup to link this computer to your Teclada account:
+ 2. Link this computer to your Teclada account:
     ```
     sudo teclada_setup setup
     ```
 
- 3. Begin accessing your computer from https://app.teclada.com/
+ 3. Go to [app.teclada.com](https://app.teclada.com/) to log in.
 
 ## `yum` / `dnf` (Fedora)
 
@@ -27,12 +27,12 @@ We support Ubuntu 20.04+, Debian 11+, and Fedora 36+. If you need packages for a
     sudo yum install teclada
     ```
 
- 2. One time setup to link this computer to your Teclada account:
+ 2. Link this computer to your Teclada account:
     ```
     sudo teclada_setup setup
     ```
 
- 3. Begin accessing your computer from https://app.teclada.com/
+ 3. Go to [app.teclada.com](https://app.teclada.com/) to log in.
 
 ## CentOS/Redhat
 
@@ -62,47 +62,31 @@ This installation method is not recommended. We have only prepared one manual in
     sudo nohup "$install_location/bin/teclada" &
     ```
 
+ 4. Go to [app.teclada.com](https://app.teclada.com/) to log in.
+
 # Mac
 We support both Intel and Apple Silicon Macs.
 
-## Installing Prerequisites
+## Installing Homebrew (if needed)
 
-Teclada needs a modern version of Bash - install it with Homebrew. It won't overwrite the Mac's built-in Bash binary.
-
+Teclada is distributed via [Homebrew](https://brew.sh/). If you don't already have Homebrew installed, install it:
 ```
-# Pre-req: Install homebrew, if you haven't already:
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-
-# Install bash
-brew install bash
 ```
 
 ## Installing Teclada
 
- 1. Download the package.
-
-    For Apple Silicon (M1, M2 macs):
+ 1. Install the package:
     ```
-    curl -L https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_arm64.tar.gz --output teclada.tar.gz
+    brew install teclada/teclada/teclada
     ```
 
-    For Intel (x86_64):
-    ```
-    curl -L https://github.com/Teclada/teclada/releases/latest/download/teclada_mac_x86_64.tar.gz --output teclada.tar.gz
-    ```
-
-2. Install Teclada (it's just unpacking a tarball):
-    
-    ```
-    sudo tar -xf teclada.tar.gz -C "/"
-    ```
-
- 2. One time setup to link this computer to your Teclada account:
+ 3. Link this computer to your Teclada account:
     ```
     sudo teclada_setup setup
     ```
 
- 3. Begin accessing your computer from https://app.teclada.com/
+ 4. Go to [app.teclada.com](https://app.teclada.com/) to log in.
 
 # Installing without Root
 
