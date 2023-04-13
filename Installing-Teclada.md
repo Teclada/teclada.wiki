@@ -2,7 +2,7 @@ The Teclada host runtime works like an advanced `sshd`, but is much easier to se
 
 # Linux
 
-We support Ubuntu 20.04+, Debian 11+, and Fedora 36+. If you need packages for another distro, please contact us and let us know - so we can prioritize it.
+We support Ubuntu 20.04+, Debian 11+, Fedora 36+, and Linux Mint 20+. If you need packages for another distro, please contact us and let us know - so we can prioritize it.
 
 ## `apt` (Debian, Ubuntu)
 
